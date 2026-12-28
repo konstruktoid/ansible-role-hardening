@@ -9,6 +9,12 @@ fi
 {
 echo "# Ansible Role for Server Hardening
 
+> **Note**
+> Ansible Galaxy support is deprecated because of the
+> [security incident at galaxy.ansible.com](https://forum.ansible.com/t/galaxy-ansible-com-currently-down/47041).
+> Install the role from GitHub instead, see [Requirements](#requirements).
+> The Galaxy metadata in \`meta/main.yml\` is still updated.
+
 This is an [Ansible](https://www.ansible.com/) role designed to enhance the
 security of servers running on AlmaLinux, Debian, or Ubuntu.
 
