@@ -40,7 +40,6 @@
 │       ├── prepare.yml
 │       └── verify.yml
 ├── README.md
-├── renovate.json
 ├── requirements-dev.txt
 ├── requirements-upstream.txt
 ├── requirements.yml
@@ -162,5 +161,5 @@
 │   └── test.yml
 └── tox.ini
 
-40 directories, 123 files
+40 directories, 122 files
 ```
