@@ -1,19 +1,19 @@
 ---
 collections:
   - name: ansible.posix
-    version: 2.1.0
+    version: 2.2.2
     source: https://github.com/ansible-collections/ansible.posix.git
     type: git
   - name: community.crypto
-    version: 3.1.1
+    version: 3.7.0
     source: https://github.com/ansible-collections/community.crypto.git
     type: git
   - name: community.docker
-    version: 5.2.1
+    version: 5.4.2
     source: https://github.com/ansible-collections/community.docker.git
     type: git
   - name: community.general
-    version: 12.5.0
+    version: 14.1.0
     source: https://github.com/ansible-collections/community.general.git
     type: git
   - name: community.library_inventory_filtering_v1
