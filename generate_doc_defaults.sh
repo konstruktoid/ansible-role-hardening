@@ -196,9 +196,9 @@ containers (\`docker\`), see [TESTING.md](TESTING.md).
 
 This role requires the following Ansible collections to be installed:
 
-- \`ansible.posix\`
-- \`community.crypto\`
-- \`community.general\`
+- [\`ansible.posix\`](https://github.com/ansible-collections/ansible.posix)
+- [\`community.crypto\`](https://github.com/ansible-collections/community.crypto)
+- [\`community.general\`](https://github.com/ansible-collections/community.general)
 
 Install using the requirements file with \`ansible-galaxy install -r requirements.yml\`."
 
