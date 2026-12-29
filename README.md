@@ -15,7 +15,7 @@ This is an [Ansible](https://www.ansible.com/) role designed to enhance the
 security of servers running on AlmaLinux, Debian, or Ubuntu.
 
 It's [systemd](https://freedesktop.org/wiki/Software/systemd/) focused
-and requires Ansible version 2.18 or higher.
+and requires Ansible version 2.19 or higher.
 
 The role is tested against, and supports, the following operating systems:
 
@@ -1033,9 +1033,9 @@ containers (`docker`), see [TESTING.md](TESTING.md).
 
 This role requires the following Ansible collections to be installed:
 
-- `ansible.posix`
-- `community.crypto`
-- `community.general`
+- [`ansible.posix`](https://github.com/ansible-collections/ansible.posix)
+- [`community.crypto`](https://github.com/ansible-collections/community.crypto)
+- [`community.general`](https://github.com/ansible-collections/community.general)
 
 Install using the requirements file with `ansible-galaxy install -r requirements.yml`.
 
